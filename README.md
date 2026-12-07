@@ -32,7 +32,7 @@ I enjoy working on the complete machine learning lifecycle,
 from data preprocessing and model training to evaluation
 and deployment.
 
-- 🎓 Pursuing BCA at JB Knowledge Park
+- 🎓 Pursuing BCA at Maharishi Dayanand University
 - 🧠 Currently exploring NLP, Transformers and Generative AI
 - 🔭 Building end-to-end AI and Deep Learning projects
 - 🚀 Interested in AI model deployment and ML System Design
